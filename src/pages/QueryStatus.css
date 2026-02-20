@@ -1,0 +1,145 @@
+.query-page {
+  padding: 80px 60px;
+}
+
+.query-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.query-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.empty-state {
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* Doubt Card */
+
+.doubt-card {
+  padding: 30px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .doubt-card {
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .doubt-card {
+  background: #1e293b;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* Header */
+
+.doubt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.doubt-question {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Status */
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #f59e0b;
+  color: white;
+}
+
+.status-badge.solved {
+  background: #10b981;
+  color: white;
+}
+
+/* Answer Section */
+
+.answer-box {
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+body.light-mode .answer-box {
+  background: #f1f5f9;
+}
+
+body.dark-mode .answer-box {
+  background: #334155;
+}
+
+/* Feedback */
+
+.feedback-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.star-rating {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.star {
+  color: #ccc;
+  margin-right: 5px;
+}
+
+.star.active {
+  color: #fbbf24;
+}
+
+.feedback-section textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  resize: none;
+}
+
+body.light-mode .feedback-section textarea {
+  background: #f1f5f9;
+}
+
+body.dark-mode .feedback-section textarea {
+  background: #475569;
+  color: white;
+}
+
+.feedback-section button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  color: white;
+  cursor: pointer;
+}
+
+.feedback-section button:hover {
+  transform: translateY(-2px);
+}
+
+.submitted-feedback {
+  font-size: 14px;
+  color: #2f6df6;
+}

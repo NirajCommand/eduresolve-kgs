@@ -1,0 +1,161 @@
+.teams-page {
+  padding: 80px 100px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ================= PAGE TITLE ================= */
+
+.page-title {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  letter-spacing: 0.5px;
+}
+
+/* ================= SECTION BLOCK ================= */
+
+.section-block {
+  margin-bottom: 80px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #2f6df6;
+  display: block;
+  margin-top: 8px;
+  border-radius: 10px;
+}
+
+/* ================= LARGE FORM ================= */
+
+.large-form {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.large-form input {
+  flex: 1;
+  padding: 18px 20px;
+  font-size: 15px;
+  border-radius: 14px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+body.light-mode .large-form input {
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+
+body.dark-mode .large-form input {
+  background: #1e293b;
+  color: white;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+.large-form input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(47,109,246,0.3);
+}
+
+.large-form button {
+  padding: 16px 30px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.large-form button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px rgba(47,109,246,0.4);
+}
+
+/* ================= TEAMS GRID ================= */
+
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+/* ================= TEAM CARD ================= */
+
+.team-card {
+  padding: 35px;
+  border-radius: 20px;
+  transition: 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+body.light-mode .team-card {
+  background: #ffffff;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .team-card {
+  background: #1e293b;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+}
+
+.team-card::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  right: -40%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(47,109,246,0.15), transparent);
+  transition: 0.5s ease;
+}
+
+.team-card:hover::before {
+  transform: scale(1.4);
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+}
+
+.team-card h4 {
+  margin-bottom: 15px;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.join-code {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+.enter-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.enter-btn:hover {
+  box-shadow: 0 12px 25px rgba(47,109,246,0.4);
+}

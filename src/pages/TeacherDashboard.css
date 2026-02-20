@@ -1,0 +1,229 @@
+/* ================= BASE MODE ================= */
+
+body.dark-mode {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+body.light-mode {
+  background: #f4f6fa;
+  color: #111111;
+}
+
+/* ================= WELCOME SECTION ================= */
+
+.welcome-box {
+  padding: 110px 60px 40px;
+  margin: 30px 60px 0;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+}
+
+body.light-mode .welcome-box {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border: 4px solid rgba(47,109,246,0.3);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .welcome-box {
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  border: 2px solid rgba(255,255,255,0.15);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.welcome-box h3 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.welcome-box p {
+  font-size: 14px;
+}
+
+body.dark-mode .welcome-box p {
+  color: #cbd5f5;
+}
+
+/* ================= DASHBOARD LAYOUT ================= */
+
+.dashboard-layout {
+  display: flex;
+  gap: 50px;
+  padding: 60px 80px 60px;
+  min-height: calc(100vh - 150px);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+body.light-mode .dashboard-layout {
+  background: #f4f6fa;
+}
+
+body.dark-mode .dashboard-layout {
+  background: #0f172a;
+}
+
+/* ================= LEFT PANEL ================= */
+
+.stats-panel {
+  flex: 0 0 320px;
+  padding: 28px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .stats-panel {
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .stats-panel {
+  background-color: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  color: #ffffff;
+}
+
+/* ================= RIGHT GRID ================= */
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* ================= ACTION CARDS ================= */
+
+.action-card {
+  border-radius: 22px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+body.light-mode .action-card {
+  background-color: #ffffff;
+  border: 5px solid rgba(47,109,246,0.15);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .action-card {
+  background-color: #1e293b;
+  border: 2px solid rgba(255,255,255,0.08);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  color: #ffffff;
+}
+
+
+/* Highlight card like student dashboard */
+
+.action-card.highlight {
+  background: linear-gradient(135deg, #2b426e, #3173d5);
+  color: #ffffff;
+  border: none;
+}
+/* ================= ANNOUNCEMENT BOX ================= */
+
+.announcement-box,
+.announcement-list {
+  padding: 28px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .announcement-box,
+body.light-mode .announcement-list {
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .announcement-box,
+body.dark-mode .announcement-list {
+  background-color: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  color: #ffffff;
+}
+
+.announcement-box select,
+.announcement-box input,
+.announcement-box textarea {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+body.light-mode .announcement-box select,
+body.light-mode .announcement-box input,
+body.light-mode .announcement-box textarea {
+  background: #f1f5f9;
+}
+
+body.dark-mode .announcement-box select,
+body.dark-mode .announcement-box input,
+body.dark-mode .announcement-box textarea {
+  background: #334155;
+  color: white;
+}
+
+.announcement-box button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2f6df6;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.announcement-box button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(47,109,246,0.4);
+}
+
+.announcement-item {
+  margin-bottom: 15px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .action-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}

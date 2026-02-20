@@ -1,0 +1,105 @@
+.auth-section {
+  min-height: 100vh;
+  background-image: url("/background1.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 20, 40, 0.7);
+  backdrop-filter: blur(4px);
+}
+
+.auth-box {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.auth-box h2 {
+  color: #d6b57a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: #d6b57a;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #c9a963;
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
+.error-text {
+  margin-top: 15px;
+  color: #ff6b6b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.auth-footer {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.auth-footer span {
+  color: #d6b57a;
+  cursor: pointer;
+}
+
+.auth-footer span:hover {
+  text-decoration: underline;
+}
+
+.register-box {
+  max-height: 85vh;
+  overflow-y: auto;
+}

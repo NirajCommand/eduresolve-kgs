@@ -1,0 +1,137 @@
+:root {
+  --primary-gold: #d6b57a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("/background1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0 20px;
+
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(10, 20, 40, 0.65);
+  backdrop-filter: blur(2px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+
+  transform: translateY(9vh);
+}
+
+.brand {
+  color: var(--primary-gold);
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.main-title {
+  font-size: clamp(36px, 8vw, 72px);
+  font-weight: 700;
+  color: var(--primary-gold);
+  margin: 15px 0;
+}
+
+.tagline {
+  font-size: clamp(14px, 3vw, 20px);
+  margin-bottom: 25px;
+  color: #e5e7eb;
+  padding: 0 10px;
+}
+
+.explore-btn {
+  background-color: var(--primary-gold);
+  color: #1a1a1a;
+  padding: 12px 28px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #c9a963;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.info {
+  margin-top: 35px;
+  font-size: 14px;
+}
+
+.current-affairs-box {
+  width: 100%;
+  max-width: 700px;
+  margin: 18px auto 0 auto;
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 16px 18px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.current-affairs-box h5 {
+  color: var(--primary-gold);
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.affairs-list {
+  padding-left: 18px;
+}
+
+.affairs-list li {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.tech-title {
+  color: #f0d9a0;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.tech-info {
+  font-size: 13px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .current-affairs-box {
+    font-size: 12px;
+  }
+
+  .affairs-list li,
+  .tech-info {
+    font-size: 12px;
+  }
+}

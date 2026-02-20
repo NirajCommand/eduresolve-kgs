@@ -1,0 +1,140 @@
+.teacher-doubts-page {
+  padding: 80px 60px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.teacher-info {
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.teacher-code {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.doubts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.empty-state {
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  opacity: 0.6;
+}
+
+/* Doubt Card */
+
+.doubt-card {
+  padding: 28px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .doubt-card {
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .doubt-card {
+  background: #1e293b;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* Header */
+
+.doubt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.class-name {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+
+.question-text {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Status */
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #f59e0b;
+  color: white;
+}
+
+.status-badge.solved {
+  background: #10b981;
+  color: white;
+}
+
+/* Answer Section */
+
+.answer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.answer-section textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  resize: none;
+}
+
+body.light-mode .answer-section textarea {
+  background: #f1f5f9;
+}
+
+body.dark-mode .answer-section textarea {
+  background: #334155;
+  color: white;
+}
+
+.answer-section button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  color: white;
+  cursor: pointer;
+}
+
+.answer-section button:hover {
+  transform: translateY(-2px);
+}
+
+.answer-box {
+  padding: 16px;
+  border-radius: 12px;
+}
+
+body.light-mode .answer-box {
+  background: #f1f5f9;
+}
+
+body.dark-mode .answer-box {
+  background: #334155;
+}

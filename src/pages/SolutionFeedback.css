@@ -1,0 +1,79 @@
+.feedback-page {
+  padding: 80px 60px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.feedback-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.empty-state {
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  opacity: 0.6;
+}
+
+/* Feedback Card */
+
+.feedback-card {
+  padding: 28px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .feedback-card {
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .feedback-card {
+  background: #1e293b;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* Question */
+
+.feedback-question {
+  font-weight: 500;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* Star Rating */
+
+.feedback-rating {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.star {
+  color: #cbd5e1;
+  margin-right: 5px;
+}
+
+.star.active {
+  color: #fbbf24;
+}
+
+/* Comment */
+
+.feedback-comment {
+  padding: 14px;
+  border-radius: 12px;
+}
+
+body.light-mode .feedback-comment {
+  background: #f1f5f9;
+}
+
+body.dark-mode .feedback-comment {
+  background: #334155;
+}

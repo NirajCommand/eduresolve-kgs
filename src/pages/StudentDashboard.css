@@ -1,0 +1,233 @@
+/* ================= BASE MODE ================= */
+
+body.dark-mode {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+body.light-mode {
+  background: #f4f6fa;
+  color: #111111;
+}
+
+/* ================= WELCOME SECTION ================= */
+
+.welcome-section {
+  padding: 110px 60px 40px;
+  margin: 30px 60px 0;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+}
+
+body.light-mode .welcome-section {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border: 4px solid rgba(47,109,246,0.3);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .welcome-section {
+  background:linear-gradient(135deg, #2f6df6, #1e4fc4);
+  border: 2px solid rgba(255,255,255,0.15);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.welcome-left h3 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.welcome-left p {
+  font-size: 14px;
+}
+
+body.dark-mode .welcome-left p {
+  color: #cbd5f5;
+}
+
+.welcome-right {
+  text-align: right;
+}
+
+.welcome-right h5 {
+  margin: 2px 0 0;
+  font-weight: 600;
+  color: #f4a526;
+}
+
+.welcome-date {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+body.dark-mode .welcome-date {
+  color: #cbd5f5;
+}
+
+/* ================= DASHBOARD LAYOUT ================= */
+
+.dashboard-container {
+  display: flex;
+  gap: 50px;
+  padding: 60px 80px 60px;
+  min-height: calc(100vh - 150px);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* THIS FIXES YOUR MAIN PROBLEM */
+body.light-mode .dashboard-container {
+  background: #f4f6fa;
+}
+
+body.dark-mode .dashboard-container {
+  background: #0f172a;
+}
+
+/* ================= LEFT PANEL ================= */
+
+.updates-panel {
+  flex: 0 0 320px;
+  padding: 28px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .updates-panel {
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .updates-panel {
+  background-color: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  color: #ffffff;
+}
+
+.update-item {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+body.light-mode .update-item {
+  background-color: #f1f5f9;
+}
+
+body.dark-mode .update-item {
+  background-color: #334155;
+}
+
+/* ================= RIGHT GRID ================= */
+
+.actions-panel {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* ================= ACTION CARDS ================= */
+
+.action-card {
+  border-radius: 22px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.action-card h5 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.action-card p {
+  font-size: 14px;
+}
+
+.action-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+body.light-mode .action-card {
+  background-color: #ffffff;
+  border: 5px solid rgba(47,109,246,0.15);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .action-card {
+  background-color: #1e293b;
+  border: 2px solid rgba(255,255,255,0.08);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  color: #ffffff;
+}
+
+/* Highlight card */
+
+.action-card.highlight {
+  background: linear-gradient(135deg, #2b426e, #3173d5) ;
+  color: #ffffff;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .actions-panel {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .actions-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+.welcome-left h3 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.welcome-left p {
+  font-size: 14px;
+}
+
+body.dark-mode .welcome-left p {
+  color: #cbd5f5;
+}
+
+.welcome-right {
+  text-align: right;
+}
+
+.welcome-right h5 {
+  margin: 2px 0 0;
+  font-weight: 600;
+  color: #f4a526;
+}
+
+.welcome-date {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+body.dark-mode .welcome-date {
+  color: #cbd5f5;
+}

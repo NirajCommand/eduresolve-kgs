@@ -1,0 +1,137 @@
+/* ================= BASE MODE ================= */
+
+body.dark-mode {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+body.light-mode {
+  background: #f4f6fa;
+  color: #111111;
+}
+
+/* ================= WELCOME ================= */
+
+.welcome-section {
+  padding: 110px 60px 40px;
+  margin: 30px 60px 0;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+}
+
+body.light-mode .welcome-section {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border: 4px solid rgba(47,109,246,0.3);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .welcome-section {
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  border: 2px solid rgba(255,255,255,0.15);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.welcome-right {
+  text-align: right;
+}
+
+.welcome-right h5 {
+  color: #f4a526;
+}
+
+.welcome-date {
+  font-size: 12px;
+}
+
+/* ================= LAYOUT ================= */
+
+.dashboard-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+/* ================= ANNOUNCEMENT ================= */
+
+.announcement-box {
+  padding: 25px;
+  border-radius: 20px;
+}
+
+body.light-mode .announcement-box {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .announcement-box {
+  background: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.announcement-box input,
+.announcement-box textarea,
+.announcement-box select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+body.dark-mode .announcement-box input,
+body.dark-mode .announcement-box textarea,
+body.dark-mode .announcement-box select {
+  background: #334155;
+  color: white;
+}
+
+.announcement-box button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2f6df6;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.announcement-box button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(47,109,246,0.4);
+}
+
+/* ================= REPORT ================= */
+
+.report-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.report-card {
+  padding: 25px;
+  border-radius: 20px;
+  transition: 0.25s ease;
+}
+
+body.light-mode .report-card {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .report-card {
+  background: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  color: white;
+}
+
+.report-card:hover {
+  transform: translateY(-5px);
+  backdrop-filter: blur(10px);
+}

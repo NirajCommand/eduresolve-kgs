@@ -1,0 +1,91 @@
+.raise-page {
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.raise-container {
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .raise-container {
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .raise-container {
+  background: #1e293b;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* Form Elements */
+
+.raise-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.raise-container label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.raise-container select,
+.raise-container textarea {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+body.light-mode .raise-container select,
+body.light-mode .raise-container textarea {
+  background: #f1f5f9;
+}
+
+body.dark-mode .raise-container select,
+body.dark-mode .raise-container textarea {
+  background: #334155;
+  color: white;
+}
+
+.raise-container select:focus,
+.raise-container textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(47,109,246,0.3);
+}
+
+.raise-container textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.raise-container button {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #2f6df6, #1e4fc4);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.raise-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(47,109,246,0.4);
+}

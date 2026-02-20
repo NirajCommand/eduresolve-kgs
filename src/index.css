@@ -1,0 +1,113 @@
+/* ================= RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Remove default button styling */
+button {
+  background: none;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* ================= THEME ================= */
+
+body.light-mode {
+  background-color: #f4f6fa;
+  color: #111;
+}
+
+body.dark-mode {
+  background-color: #0f1a2b;
+  color: #ffffff;
+}
+
+/* ================= HEADER ================= */
+
+.top-header {
+  width: 100%;
+  height: 60px;
+  background: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+}
+
+.app-logo {
+  color: rgb(224, 191, 130);
+  font-weight: 700;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-right button,
+.header-right a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 500;
+
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.header-right button:hover,
+.header-right a:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+.logout-btn {
+  background: wheat;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #e0c089;
+  transform: translateY(-2px);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .top-header {
+    padding: 0 20px;
+  }
+}
